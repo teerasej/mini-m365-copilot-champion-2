@@ -61,11 +61,20 @@ next: {"text": "AS-IS / TO-BE", "link": "/exercises/day-1/02-as-is-to-be.html"}
 
    ![เขียนหนึ่งงานต่อหนึ่ง post-it](/images/screenshots/day-1/01-discover-work-friction/images/write-one-task-post-it.png)
 
-2. วางงานลง Work Friction Map ตามคนที่ต้องพึ่งพาเพื่อให้งานเสร็จ เลือก `Individual` เมื่อทำเองได้, `Team` เมื่อร่วมกับทีม และ `Organization` เมื่อประสานข้ามทีม
+2. วางงานลง Work Friction Map ตามคนที่ต้องพึ่งพาเพื่อให้งานเสร็จ
+
+   - `Individual` — ทำเองได้
+   - `Team` — ทำร่วมกับทีม
+   - `Organization` — ประสานงานข้ามทีม
 
    ![จัดงานตามระดับผู้ที่ต้องร่วมทำงาน](/images/screenshots/day-1/01-discover-work-friction/images/group-tasks-by-level.png)
 
-3. ทำเครื่องหมาย `S` สำหรับงานช้า, `R` สำหรับงานซ้ำ, `F` สำหรับงานที่สร้างความกังวล และ `?` สำหรับข้อมูลที่ยังไม่ชัด
+3. ทำเครื่องหมายเพื่อชี้จุดติดขัด
+
+   - `S` — งานช้า
+   - `R` — งานซ้ำ
+   - `F` — งานที่สร้างความกังวล
+   - `?` — ข้อมูลที่ยังไม่ชัด
 
    ![ใช้สัญลักษณ์เพื่อชี้จุดติดขัด](/images/screenshots/day-1/01-discover-work-friction/images/mark-work-friction-symbols.png)
 
@@ -80,7 +89,7 @@ next: {"text": "AS-IS / TO-BE", "link": "/exercises/day-1/02-as-is-to-be.html"}
 <PracticeIllustration id="d1-e01-p03" />
 
 
-เลือก pain point หนึ่งเรื่องด้วยคะแนนและเหตุผลที่เพื่อนตรวจสอบได้
+เลือก pain point หนึ่งเรื่องด้วยคะแนนและเหตุผลที่อธิบายให้เพื่อนได้
 
 #### Steps
 
@@ -100,12 +109,5 @@ next: {"text": "AS-IS / TO-BE", "link": "/exercises/day-1/02-as-is-to-be.html"}
 ## Expected Output
 
 Work Friction Map และ pain point ที่เลือกหนึ่งเรื่อง ใช้ต่อในกิจกรรม AS-IS / TO-BE ช่วงเช้า
-
-## Optional Extension
-
-<PracticeIllustration id="d1-e01-opt" />
-
-
-เขียนข้อมูลเพิ่มเติมหนึ่งรายการที่ควรเก็บเพื่อยืนยันว่าปัญหานี้เกิดบ่อยเพียงใด
 
 [← สารบัญ Day 1](/exercises/day-1/index.md) · [AS-IS Workflow and TO-BE Idea →](/exercises/day-1/02-as-is-to-be.md)

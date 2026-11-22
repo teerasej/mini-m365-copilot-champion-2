@@ -1,20 +1,4 @@
 {
-  "d1-e01-opt": {
-    "src": "/images/practices/d1-e01-opt-1536.webp",
-    "srcset": [
-      {
-        "src": "/images/practices/d1-e01-opt-768.webp",
-        "width": 768
-      },
-      {
-        "src": "/images/practices/d1-e01-opt-1536.webp",
-        "width": 1536
-      }
-    ],
-    "width": 2172,
-    "height": 724,
-    "alt": "An employee gathers evidence of how often a work problem occurs"
-  },
   "d1-e01-p01": {
     "src": "/images/practices/d1-e01-p01-1536.webp",
     "srcset": [
@@ -63,22 +47,6 @@
     "height": 724,
     "alt": "A small team prioritizes one work problem"
   },
-  "d1-e02-opt": {
-    "src": "/images/practices/d1-e02-opt-1536.webp",
-    "srcset": [
-      {
-        "src": "/images/practices/d1-e02-opt-768.webp",
-        "width": 768
-      },
-      {
-        "src": "/images/practices/d1-e02-opt-1536.webp",
-        "width": 1536
-      }
-    ],
-    "width": 2172,
-    "height": 724,
-    "alt": "Two colleagues return an incomplete document to the previous owner for clarification"
-  },
   "d1-e02-p01": {
     "src": "/images/practices/d1-e02-p01-1536.webp",
     "srcset": [
@@ -110,22 +78,6 @@
     "width": 2172,
     "height": 724,
     "alt": "An employee presents an improved workflow board to one colleague, pointing at a short row of blank cards with one distinct human-review marker"
-  },
-  "d1-e03-opt": {
-    "src": "/images/practices/d1-e03-opt-1536.webp",
-    "srcset": [
-      {
-        "src": "/images/practices/d1-e03-opt-768.webp",
-        "width": 768
-      },
-      {
-        "src": "/images/practices/d1-e03-opt-1536.webp",
-        "width": 1536
-      }
-    ],
-    "width": 2172,
-    "height": 724,
-    "alt": "An employee adapts the same plain message card for two audiences"
   },
   "d1-e03-p01": {
     "src": "/images/practices/d1-e03-p01-1536.webp",

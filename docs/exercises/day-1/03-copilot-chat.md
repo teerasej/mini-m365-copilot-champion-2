@@ -108,11 +108,4 @@ next: {"text": "Copilot in Word", "link": "/exercises/day-1/04-word.html"}
 
 บันทึกเปรียบเทียบ prompt ก่อน–หลัง และคำตอบฉบับที่ผู้เรียนตรวจแล้วหนึ่งชุด
 
-## Optional Extension
-
-<PracticeIllustration id="d1-e03-opt" />
-
-
-เปลี่ยนโทนข้อความให้เหมาะกับหัวหน้าทีมหรือเพื่อนร่วมทีม แล้วเปรียบเทียบว่าข้อมูลสำคัญยังครบหรือไม่
-
 [← AS-IS / TO-BE](/exercises/day-1/02-as-is-to-be.md) · [สารบัญ Day 1](/exercises/day-1/index.md) · [Copilot in Word →](/exercises/day-1/04-word.md)
