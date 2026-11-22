@@ -7,7 +7,7 @@ next: {"text": "Copilot Chat", "link": "/exercises/day-1/03-copilot-chat.html"}
 
 ## Exercise Overview
 
-เราจะใช้ pain point ที่เลือกมาวาดขั้นตอนปัจจุบัน แล้วเสนอวิธีทำงานใหม่ที่ระบุหน้าที่ของคนและ AI ชัดเจน กิจกรรมนี้ใช้เวลา 75 นาทีและจบด้วย pitch ให้กลุ่มคู่ฟัง
+นำปัญหาที่เลือกมาวาดขั้นตอนการทำงานเดิม แล้วออกแบบวิธีทำงานใหม่ให้ชัดว่าคนทำอะไร และ AI ช่วยตรงไหน ใช้เวลา 75 นาที ปิดท้ายด้วยการนำเสนอให้เพื่อนอีกกลุ่มฟัง
 
 ## Prerequisites
 
@@ -68,12 +68,5 @@ AS-IS และ TO-BE มีจุดเริ่มและจบเดีย�
 ## Expected Output
 
 AS-IS workflow, TO-BE workflow idea และ pitch สั้นที่ผ่าน feedback เก็บผลงานช่วงเช้าไว้เป็นบันทึกของกลุ่ม ช่วงบ่ายเริ่มฝึกจากโจทย์ตัวอย่างที่เตรียมไว้ในหน้าถัดไป
-
-## Optional Extension
-
-<PracticeIllustration id="d1-e02-opt" />
-
-
-เพิ่มเส้นทางส่งงานกลับเมื่อข้อมูลหรือการตรวจทานยังไม่ครบ
 
 [← Discover Work Friction](/exercises/day-1/01-discover-work-friction.md) · [สารบัญ Day 1](/exercises/day-1/index.md) · [เตรียมบัญชีและเริ่ม Copilot Chat →](/exercises/day-1/03-copilot-chat.md)

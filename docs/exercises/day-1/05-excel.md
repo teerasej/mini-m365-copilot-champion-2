@@ -108,6 +108,15 @@ next: {"text": "Communication and Presentation", "link": "/exercises/day-2/01-co
 <PracticeIllustration id="d1-e05-opt" />
 
 
-ขอให้ Copilot อธิบายกรณีที่สีเข้มทำให้ตีความผิด แล้วปรับชื่อกราฟหรือคำอธิบายให้คนอ่านเข้าใจง่ายขึ้น
+เลือกข้อค้นพบที่สนใจหนึ่งข้อจากผลวิเคราะห์สินค้าสามอันดับใน Practice 1 แล้วลองถาม Copilot ใน Excel ต่อให้ลึกขึ้น เช่น วิเคราะห์แนวโน้มของสินค้าอันดับแรก
+
+```text
+จากสินค้าที่มีรายได้รวมสูงสุด 3 อันดับเมื่อสักครู่ เลือกสินค้าอันดับ 1 แล้ววิเคราะห์รายได้ Q1–Q4
+ระบุไตรมาสที่รายได้สูงสุดและต่ำสุด พร้อมคำนวณส่วนต่าง
+สรุปแนวโน้มสั้น ๆ และระบุช่วงเซลล์ที่ใช้ เพื่อให้ฉันตรวจตัวเลขได้
+หากข้อมูลไม่พออธิบายสาเหตุ ให้ระบุว่าไม่ทราบสาเหตุจากข้อมูลนี้
+```
+
+ตรวจตัวเลขอย่างน้อยสองจุดกับ workbook แล้วบันทึกข้อค้นพบใหม่หนึ่งข้อ [แนวทางถามต่อใน Copilot in Excel](https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-tips)
 
 [← Copilot in Word](/exercises/day-1/04-word.md) · [สารบัญ Day 1](/exercises/day-1/index.md) · [Day 2 Communication and Presentation →](/exercises/day-2/01-communication-and-presentation.md)

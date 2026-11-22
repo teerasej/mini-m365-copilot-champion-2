@@ -111,4 +111,4 @@ next: false
 
 ถ้า Agent มีกระบวนการที่ต้องทำซ้ำ ให้ลองแยกเป็น Skill โดยใช้แนวทางจาก [SME Handoff Agent and Skill](/exercises/day-2/04-sme-handoff.md#practice-1--author-the-handoff-review-skill--35-นาที) แล้วทดสอบกับโจทย์ของกลุ่ม หากบัญชีใช้ Skill ไม่ได้ ให้เก็บขั้นตอนเดียวกันใน Instructions การเพิ่ม Skill ไม่ใช่เงื่อนไขส่งงานกลุ่ม
 
-[← SME Handoff Agent and Skill](/exercises/day-2/04-sme-handoff.md) · [สารบัญ Day 2](/exercises/day-2/index.md) · [เก็บผลงานหลังจบหลักสูตร](/index.md#เก็บผลงานหลังจบหลักสูตร)
+[← SME Handoff Agent and Skill](/exercises/day-2/04-sme-handoff.md) · [สารบัญ Day 2](/exercises/day-2/index.md) · [ภาพรวมหลักสูตร](/index.md)
