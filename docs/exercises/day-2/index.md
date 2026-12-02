@@ -39,13 +39,13 @@ next: false
 
 | เวลา | กิจกรรม | ผลลัพธ์ |
 |---|---|---|
-| 13:00–13:05 | Map the handoff | ระบุผู้เตรียม ผู้ตรวจต่อ และขอบเขต |
+| 13:00–13:05 | Explore the workshop documents | รู้ว่าแต่ละไฟล์ใช้ดูข้อมูลอะไร |
 | 13:05–13:30 | Configure agent and Knowledge | Agent อ้างแหล่งข้อมูลได้ |
-| 13:30–13:40 | Record evidence in Excel | Tracker ระบุสถานะพร้อมหลักฐาน |
-| 13:40–13:45 | Save baseline note | ร่างก่อนเพิ่ม Skill |
+| 13:30–13:40 | Test the Agent on a sample case | ตรวจว่า Agent พบเอกสารที่ขาดและข้อมูลที่ขัดกัน |
+| 13:40–13:45 | Draft a handoff note before adding the Skill | ร่างก่อนเพิ่ม Skill |
 | 13:45–14:00 | Author and add Skill | Skill ที่เติมจาก Starter หรือขั้นตอนเดียวกันใน Instructions |
 | 14:00–14:25 | Test and refine | ผลครบสามกรณีและทดสอบซ้ำหลังปรับ |
-| 14:25–14:30 | Peer review and save | Verified draft brief, tracker และ test log |
+| 14:25–14:30 | Peer review and save | Verified draft brief และ test log |
 
 ## 14:45–16:00 | Section 4: Group Agent Challenge and Showcase
 
@@ -61,6 +61,6 @@ next: false
 
 ## Expected Output
 
-เก็บงานสื่อสาร presentation, research brief, KPI findings, SME Agent พร้อม Skill หรือ Instructions, Excel tracker, verified draft handoff และ SME test log จาก Section 3 แล้วเก็บ Agent ใหม่ของกลุ่ม พร้อม project brief, test log, presentation outline หนึ่งหน้า และ feedback จาก Section 4
+เก็บงานสื่อสาร presentation, research brief, KPI findings, SME Agent พร้อม Skill หรือ Instructions, verified draft handoff และ SME test log จาก Section 3 แล้วเก็บ Agent ใหม่ของกลุ่ม พร้อม project brief, test log, presentation outline หนึ่งหน้า และ feedback จาก Section 4
 
 [← กลับสารบัญหลัก](/index.md) · [เริ่ม Communication and Presentation →](/exercises/day-2/01-communication-and-presentation.md)
