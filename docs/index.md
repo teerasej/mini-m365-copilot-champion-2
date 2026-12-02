@@ -37,7 +37,7 @@ next: false
 |---|---|---|
 | 09:00–10:30 | Communication and Presentation | [Outlook, Teams และ PowerPoint](/exercises/day-2/01-communication-and-presentation.md) ได้ร่างข้อความ รายการงาน และ presentation |
 | 10:45–12:00 | Researcher and Analyst | [Researcher](/exercises/day-2/02-researcher.md) 40 นาที และ [Analyst](/exercises/day-2/03-analyst.md) 35 นาที |
-| 13:00–14:30 | Build and Test the SME Handoff Agent and Skill | [สร้างและทดสอบ Agent พร้อม Skill](/exercises/day-2/04-sme-handoff.md) ได้ verified draft brief, tracker |
+| 13:00–14:30 | Build and Test the SME Handoff Agent and Skill | [สร้างและทดสอบ Agent พร้อม Skill](/exercises/day-2/04-sme-handoff.md) ได้ verified draft brief และ test log |
 | 14:45–16:00 | Group Agent Challenge and Showcase | [งานกลุ่มสร้างและนำเสนอ Agent](/exercises/day-2/05-group-agent-project.md) ทั้ง 5 กลุ่มเลือกโจทย์งานภายใน ทดสอบ และรับ feedback |
 
 [เปิด Day 2 และลำดับการฝึก](/exercises/day-2/index.md)

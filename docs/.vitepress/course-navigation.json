@@ -211,7 +211,7 @@
     "practices": [
       {
         "id": "d2-e04-p01",
-        "text": "Map the handoff",
+        "text": "Explore the workshop documents",
         "anchor": "practice-1--map-the-handoff--15-นาที"
       },
       {
@@ -221,12 +221,12 @@
       },
       {
         "id": "d2-e04-p03",
-        "text": "Record file evidence in Excel",
+        "text": "Test the Agent on a sample case",
         "anchor": "practice-3--record-file-evidence-in-excel--25-นาที"
       },
       {
         "id": "d2-e04-p04",
-        "text": "Save a baseline handoff note",
+        "text": "Draft a handoff note before adding the Skill",
         "anchor": "practice-4--save-a-baseline-handoff-note--15-นาที"
       },
       {
