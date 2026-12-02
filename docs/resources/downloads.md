@@ -12,6 +12,10 @@ next: false
 - <DownloadLink href="/downloads/day-2-practice-files.zip">Day 2 practice files</DownloadLink> รวมไฟล์ช่วงเช้า ชุด SME Agent/Skill และแม่แบบงานกลุ่ม
 - <DownloadLink href="/downloads/handoff-review-starter.zip">Handoff Review starter</DownloadLink> มี `SKILL.md` ที่ระดับบนสุด ให้เขียนขั้นตอนแทนข้อความในวงเล็บก่อนอัปโหลดไปยัง Agent
 
+## สไลด์ประกอบการอบรม
+
+<DownloadLink href="/downloads/krungsri-two-day-teaching-v2.pdf">ดาวน์โหลดสไลด์ทั้งสองวัน (PDF)</DownloadLink> รวม 113 หน้า
+
 ## Section 3 — SME Agent and Skill
 
 - <DownloadLink href="/files/day-2/sme-handoff/sme-handoff-test-log.md">SME test log</DownloadLink> บันทึกสามกรณีและผลทดสอบซ้ำ
